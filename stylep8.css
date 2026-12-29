@@ -1,0 +1,8 @@
+div p {
+    color: blue;
+}
+div > p {
+    background-color: #fff3cd;
+}
+
+
